@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/roland_alam/static/css/main.728cf4ab.css",
+    "main.js": "/roland_alam/static/js/main.d44541c9.js",
+    "static/js/453.fb53965e.chunk.js": "/roland_alam/static/js/453.fb53965e.chunk.js",
+    "index.html": "/roland_alam/index.html",
+    "static/media/neurosite-logo.svg": "/roland_alam/static/media/neurosite-logo.bdef522634c7a2bddec3a44732ab19ed.svg",
+    "main.728cf4ab.css.map": "/roland_alam/static/css/main.728cf4ab.css.map",
+    "main.d44541c9.js.map": "/roland_alam/static/js/main.d44541c9.js.map",
+    "453.fb53965e.chunk.js.map": "/roland_alam/static/js/453.fb53965e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.728cf4ab.css",
+    "static/js/main.d44541c9.js"
+  ]
+}
